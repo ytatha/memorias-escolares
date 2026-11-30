@@ -104,7 +104,6 @@ texto: [
 }
 ];
 
-// Total esperado (o site original menciona 15, mas lista 11 — mantemos o total da lista)
 const TOTAL_REDACOES = redacoes.length;
 
 // --
@@ -155,7 +154,6 @@ document.body.style.overflow = "";
 modalClose.addEventListener("click", fecharModal);
 modalOverlay.addEventListener("click", fecharModal);
 
-// Fechar com ESC
 document.addEventListener("keydown", (event) => {
 if (event.key === "Escape" && modal.classList.contains("active")) {
 fecharModal();
