@@ -1,289 +1,137 @@
-/* RESET */
-* {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Trajetória Escolar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-/* TEMA ESCURO */
-body {
-font-family: 'Segoe UI', Tahoma, sans-serif;
-background: #0d1b2a;
-color: #dbe7ef;
-line-height: 1.6;
-}
+<!
+-CABEÇALHO -->
+<header class="hero">
+<div class="hero-content">
+<h1>Minha Trajetória Escolar</h1>
+<p>Do Jardim de Infância ao 3º ano do Ensino Médio — memórias que construíram quem eu sou.</p>
+<span class="badge">🎓 Formandos 2026 🎓</span>
+</div>
+</header>
+<!
+-LINHA DO TEMPO -->
+<main class="timeline">
+<!
+-INFANTIL -->
+<section class="etapa">
+<h2>Jardim de Infância / Pré-escola</h2>
+<p class="subtitulo">Onde tudo começou: descobertas, amizades e muita imaginação.</p>
+<article class="card">
+<h3>Meu primeiro dia</h3>
+<p>Chorei quando minha mãe foi embora, mas a tia me deu um abraço e eu não parava de chorar. Em minutos, já estava desenhando e brincando com massinha.</p>
+</article>
 
-/* CABEÇALHO */
-.hero {
-background: linear-gradient(135deg, #1b263b 0%, #243b53 50%, #1f3a5f 100%);
-padding: 4rem 1.5rem;
-text-align: center;
-}
+<article class="card">
+<h3>Primeira amizade</h3>
+<p>Conheci minha primeira amiga depois de uma brincadeira de casinha na escola. Ela se chamava Larissa e, depois de uns dias, descobri que a mãe dela era amiga da minha mãe.</p>
+<p class="curiosidade"><strong>Curiosidade:</strong> Nessa época, eu colecionava tampinhas de garrafa e desenhava muito. Minha mãe me encontrava cheio de tinta e papel espalhados pelo chão depois de tentar fazer meus próprios desenhos!</p>
+</article>
+</section>
 
-.hero h1 {
-font-size: 2.6rem;
-color: #8ecae6;
-letter-spacing: 1px;
-text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-}
+<!
+-FUNDAMENTAL I -->
+<section class="etapa">
+<h2>Ensino Fundamental I (1º ao 5º ano)</h2>
+<p class="subtitulo">Alfabetização, primeiros desafios e muitas descobertas.</p>
+<article class="card">
+<h3>Primeiros conhecimentos</h3>
+<p>No 1º ano do ensino fundamental, aprendi a escrever e ler aos poucos, com muita paciência da professora.</p>
+</article>
 
-.hero p {
-margin-top: 0.8rem;
-font-size: 1.1rem;
-color: #a9c3d4;
-}
+<article class="card">
+<h3>4º ano: ano de despedidas</h3>
+<p>Foi o último ano antes de mudar de cidade. Um ano de despedidas, recordações e muitas dificuldades.</p>
+</article>
 
-.badge {
-display: inline-block;
-margin-top: 1.2rem;
-background: #1f3a5f;
-border: 1px solid #3d6b9e;
-color: #cfe8f5;
-padding: 0.4rem 1.2rem;
-border-radius: 30px;
-font-size: 0.9rem;
-letter-spacing: 1px;
-}
+<article class="card">
+<h3>Adaptação em uma escola nova</h3>
+<p>Estudei em Recife o 5º ano do fundamental. Fiz novas amizades que me ajudaram a melhorar meu português.</p>
+<p class="curiosidade"><strong>Momento inesquecível:</strong> O dia em que consegui me virar e conversar com as pessoas em português sem medo.</p>
+</article>
+</section>
 
-/* LINHA DO TEMPO */
-.timeline {
-max-width: 900px;
-margin: 0 auto;
-padding: 2.5rem 1.5rem 4rem;
-}
+<!
+-FUNDAMENTAL II -->
+<section class="etapa">
+<h2>Ensino Fundamental II (6º ao 9º ano)</h2>
+<p class="subtitulo">Mudanças, descobertas, trabalho em equipe e desafios superados.</p>
+<article class="card">
+<h3>Feira de ciências</h3>
+<p>No 6º ano, fiz uma maquete de vulcão que soltava "lava" de bicarbonato. Foi o melhor projeto de todos, na opinião da turma inteira.</p>
+</article>
 
-.etapa {
-margin-bottom: 3rem;
-position: relative;
-padding-left: 1.2rem;
-border-left: 3px solid #2f5d8a;
-}
+<article class="card">
+<h3>Mudança de escola</h3>
+<p>No 7º ano, veio a pandemia de covid-19. Fiquei trancado em casa quase 2 anos, sem estudar e sem videoaula.</p>
+</article>
 
-.etapa h2 {
-color: #8ecae6;
-font-size: 1.6rem;
-margin-bottom: 0.3rem;
-}
+<article class="card">
+<h3>Volta às aulas</h3>
+<p>No 8º ano, voltei às aulas e fiz novos amigos em Fortaleza.</p>
+<p class="curiosidade"><strong>Causo marcante:</strong> No 9º ano, fui aluno destaque com as melhores notas do colégio.</p>
+</article>
+</section>
 
-.subtitulo {
-color: #8aa8bd;
-font-style: italic;
-margin-bottom: 1.2rem;
-}
+<!
+-ENSINO MÉDIO -->
+<section class="etapa">
+<h2>Ensino Médio (1º ao 3º ano)</h2>
+<p class="subtitulo">Maturidade, escolhas, amigos para a vida e a reta final.</p>
+<article class="card">
+<h3>Novos horizontes</h3>
+<p>Chegar ao 1º ano foi assustador: novos professores, mais responsabilidade. Mas fiz amigos que estão comigo até hoje e descobri paixões (história e química). Fiz amizades depois de brigas e, no final, somos melhores amigos.</p>
+</article>
 
-/* CARDS */
-.card {
-background: #13273a;
-border: 1px solid #1f3a5f;
-border-left: 4px solid #3d6b9e;
-border-radius: 10px;
-padding: 1.2rem 1.4rem;
-margin-bottom: 1.2rem;
-transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
+<article class="card">
+<h3>Concentração e estudos</h3>
+<p>No 2º ano, me esforcei muito para ter boas notas e ser aluno exemplar.</p>
+</article>
 
-.card:hover {
-transform: translateY(-4px);
-box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
-border-left-color: #8ecae6;
-}
+<article class="card">
+<h3>O fim de uma jornada</h3>
+<p>O 3º ano foi intenso: estudos, pressão, despedidas. Realizei vários vestibulares com fé de passar em medicina ou odontologia.</p>
+<p class="curiosidade"><strong>Superação:</strong> No 3º ano, aprendi a gerenciar o tempo, a importância de pedir ajuda quando necessário e a pensar no futuro que depende de mim.</p>
+</article>
+</section>
 
-.card h3 {
-color: #b5dcf0;
-margin-bottom: 0.6rem;
-font-size: 1.2rem;
-}
+<!
+-PORTFÓLIO -->
+<section class="portfolio">
+<h2>Portfólio de Redações</h2>
+<p>Produções literárias e textuais desenvolvidas nas aulas de Língua Portuguesa e Redação. Clique em um tema para ler o texto completo.</p>
+<ul class="lista-redacoes" id="lista-redacoes">
+<!
+-Preenchido via JavaScript -->
+</ul>
+<p class="total" id="total-redacoes"></p>
+</section>
 
-.card p {
-color: #c8d9e4;
-font-size: 0.97rem;
-}
+</main>
 
-.curiosidade {
-margin-top: 0.8rem;
-padding: 0.6rem 0.9rem;
-background: #1a3348;
-border-left: 3px solid #5aa9d6;
-border-radius: 6px;
-font-size: 0.92rem;
-color: #b5dcf0;
-}
+<!
+-MODAL DE REDAÇÃO -->
+<div class="modal" id="modal" aria-hidden="true">
+<div class="modal-overlay" id="modal-overlay"></div>
+<div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+<button class="modal-close" id="modal-close" aria-label="Fechar">&times;</button>
+<h3 id="modal-titulo"></h3>
+<span class="modal-nota" id="modal-nota"></span>
+<div class="modal-texto" id="modal-texto"></div>
+</div>
+</div>
+<footer>
+<p>🎓 Minha Trajetória Escolar — 2026 🎓</p>
+</footer>
 
-.curiosidade strong {
-color: #8ecae6;
-}
-
-/* PORTFÓLIO */
-.portfolio {
-margin-top: 3rem;
-padding-top: 2rem;
-border-top: 2px dashed #2f5d8a;
-}
-
-.portfolio h2 {
-color: #8ecae6;
-font-size: 1.6rem;
-margin-bottom: 0.6rem;
-}
-
-.portfolio > p {
-color: #8aa8bd;
-margin-bottom: 1.5rem;
-}
-
-.lista-redacoes {
-list-style: none;
-}
-
-.lista-redacoes li {
-display: flex;
-justify-content: space-between;
-align-items: center;
-gap: 1rem;
-background: #13273a;
-border: 1px solid #1f3a5f;
-border-radius: 8px;
-padding: 0.9rem 1.1rem;
-margin-bottom: 0.7rem;
-transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-cursor: pointer;
-}
-
-.lista-redacoes li:hover {
-background: #1a3348;
-border-color: #3d6b9e;
-transform: translateX(4px);
-}
-
-.tema {
-color: #c8d9e4;
-font-size: 0.92rem;
-flex: 1;
-}
-
-.nota {
-background: #2f5d8a;
-color: #e8f4fb;
-font-weight: bold;
-padding: 0.25rem 0.7rem;
-border-radius: 20px;
-font-size: 0.85rem;
-white-space: nowrap;
-}
-
-.total {
-margin-top: 1.5rem;
-font-size: 0.9rem;
-color: #8aa8bd;
-font-style: italic;
-}
-
-/* MODAL */
-.modal {
-display: none;
-position: fixed;
-inset: 0;
-z-index: 1000;
-align-items: center;
-justify-content: center;
-padding: 1.5rem;
-}
-
-.modal.active {
-display: flex;
-}
-
-.modal-overlay {
-position: absolute;
-inset: 0;
-background: rgba(5, 12, 20, 0.85);
-backdrop-filter: blur(3px);
-}
-
-.modal-content {
-position: relative;
-background: #13273a;
-border: 1px solid #3d6b9e;
-border-radius: 12px;
-padding: 2rem 2rem 1.5rem;
-max-width: 700px;
-width: 100%;
-max-height: 80vh;
-overflow-y: auto;
-box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
-animation: fadeIn 0.25s ease;
-}
-
-@keyframes fadeIn {
-from { opacity: 0; transform: translateY(15px); }
-to { opacity: 1; transform: translateY(0); }
-}
-
-.modal-close {
-position: absolute;
-top: 0.8rem;
-right: 1rem;
-background: none;
-border: none;
-color: #8ecae6;
-font-size: 1.8rem;
-cursor: pointer;
-line-height: 1;
-}
-
-.modal-close:hover {
-color: #ffffff;
-}
-
-.modal-content h3 {
-color: #b5dcf0;
-font-size: 1.15rem;
-margin-bottom: 0.5rem;
-padding-right: 1.5rem;
-}
-
-.modal-nota {
-display: inline-block;
-background: #2f5d8a;
-color: #e8f4fb;
-font-weight: bold;
-padding: 0.2rem 0.8rem;
-border-radius: 20px;
-font-size: 0.85rem;
-margin-bottom: 1rem;
-}
-
-.modal-texto p {
-color: #c8d9e4;
-margin-bottom: 0.8rem;
-text-align: justify;
-}
-
-/* RODAPÉ */
-footer {
-text-align: center;
-padding: 2rem 1rem;
-background: #081420;
-color: #6f95ad;
-font-size: 0.9rem;
-letter-spacing: 1px;
-border-top: 1px solid #1a3348;
-}
-
-/* RESPONSIVO */
-@media (max-width: 600px) {
-.hero h1 {
-font-size: 1.9rem;
-}
-.etapa h2 {
-font-size: 1.3rem;
-}
-.lista-redacoes li {
-flex-direction: column;
-align-items: flex-start;
-gap: 0.5rem;
-}
-.modal-content {
-padding: 1.5rem 1.2rem;
-}
-}
+<script src="main.js"></script>
+</body>
+</html>
