@@ -1,147 +1,87 @@
-/* ===== TEMA GIRASSOL VIVIDO ===== */
+/* ===== TEMA AZUL BEBÊ ===== */
 :root {
---amarelo: #FFD400;
---amarelo-vivo: #FFC300;
---amarelo-claro: #FFF7C2;
---laranja: #FF9F1C;
---marrom: #5C3D1E;
---verde: #7CB518;
---branco: #FFFFFF;
---creme: #FFFDF0;
---texto: #3A2A12;
+  --azul-bebe: #AEE2FF;      /* azul bebê principal */
+  --azul-claro: #E3F4FF;     /* fundo suave */
+  --azul-medio: #7FC8F8;     /* detalhes */
+  --azul-escuro: #4A90C2;    /* títulos */
+  --branco: #FFFFFF;
+  --texto: #2C3E50;
 }
 
-/* Fundo creme com pontinhos brancos (flores simples) */
+/* Fundo geral azul bebê */
 body {
-background-color: var(--creme);
-background-image:
-radial-gradient(circle at 12% 18%, #fff 6px, transparent 7px),
-radial-gradient(circle at 82% 35%, #fff 5px, transparent 6px),
-radial-gradient(circle at 28% 78%, #fff 7px, transparent 8px),
-radial-gradient(circle at 68% 12%, #fff 4px, transparent 5px),
-radial-gradient(circle at 50% 55%, #fff 5px, transparent 6px);
-background-size: 320px 320px, 420px 420px, 360px 360px, 480px 480px, 280px 280px;
-color: var(--texto);
-font-family: "Georgia", "Segoe UI", sans-serif;
-line-height: 1.6;
-overflow-x: hidden;
+  background-color: var(--azul-claro);
+  color: var(--texto);
+  font-family: "Georgia", "Segoe UI", sans-serif;
+  line-height: 1.6;
 }
 
-/* Cabeçalho com degradê bem vivo */
+/* Cabeçalho com degradê azul bebê */
 header, .hero, h1 {
-background: linear-gradient(135deg, var(--amarelo) 0%, var(--laranja) 60%, var(--amarelo-vivo) 100%);
-color: var(--marrom);
-text-shadow: 1px 1px 0 var(--branco);
-padding: 24px;
-border-radius: 0 0 24px 24px;
+  background: linear-gradient(135deg, var(--azul-bebe) 0%, var(--azul-medio) 100%);
+  color: var(--texto);
+  text-shadow: 1px 1px 0 var(--branco);
+  padding: 24px;
+  border-radius: 0 0 24px 24px;
 }
 
-h1 { font-size: 2.2rem; }
-
-/* Títulos de seção com girassol e cor viva */
+/* Títulos de seção */
 h2 {
-color: var(--marrom);
-background: linear-gradient(90deg, var(--amarelo-claro), var(--branco));
-border-left: 8px solid var(--amarelo-vivo);
-padding: 10px 14px;
-border-radius: 0 14px 14px 0;
+  color: var(--azul-escuro);
+  background: linear-gradient(90deg, var(--azul-claro), var(--branco));
+  border-left: 8px solid var(--azul-bebe);
+  padding: 10px 14px;
+  border-radius: 0 14px 14px 0;
 }
-h2::before { content: "🌻 "; }
 
-h3 { color: var(--laranja); }
+h3 { color: var(--azul-medio); }
 
-/* Cards com borda amarela e flor branca no canto */
+/* Cards */
 section, .card, article {
-background: var(--branco);
-border: 2px solid var(--amarelo-claro);
-border-radius: 18px;
-padding: 20px;
-margin: 20px 0;
-box-shadow: 0 6px 16px rgba(255,159,28,0.18);
-position: relative;
-transition: transform .25s, box-shadow .25s;
+  background: var(--branco);
+  border: 2px solid var(--azul-bebe);
+  border-radius: 18px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 6px 16px rgba(127,200,248,0.2);
+  transition: transform .25s, box-shadow .25s;
 }
 section:hover, .card:hover, article:hover {
-transform: translateY(-4px);
-box-shadow: 0 10px 22px rgba(255,159,28,0.3);
-}
-section::after, .card::after, article::after {
-content: "🤍";
-position: absolute;
-top: 8px; right: 12px;
-font-size: 18px;
-opacity: .8;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(127,200,248,0.35);
 }
 
-/* Links e botões vivos */
-a { color: var(--laranja); text-decoration: none; border-bottom: 2px dotted var(--amarelo-vivo); }
-a:hover { color: var(--marrom); background: var(--amarelo-claro); }
+/* Links */
+a { color: var(--azul-escuro); text-decoration: none; border-bottom: 2px dotted var(--azul-medio); }
+a:hover { color: var(--texto); background: var(--azul-claro); }
 
+/* Botões */
 button, .btn {
-background: linear-gradient(135deg, var(--amarelo), var(--laranja));
-color: var(--marrom);
-border: none;
-border-radius: 26px;
-padding: 10px 24px;
-font-weight: bold;
-cursor: pointer;
-transition: transform .2s, filter .2s;
+  background: linear-gradient(135deg, var(--azul-bebe), var(--azul-medio));
+  color: var(--texto);
+  border: none;
+  border-radius: 26px;
+  padding: 10px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform .2s, filter .2s;
 }
-button:hover, .btn:hover { transform: scale(1.06); filter: brightness(1.08); }
+button:hover, .btn:hover { transform: scale(1.06); filter: brightness(1.05); }
 
-/* Notas das redações em destaque */
+/* Notas das redações */
 .nota, .score {
-background: var(--amarelo-vivo);
-color: var(--marrom);
-font-weight: bold;
-padding: 2px 10px;
-border-radius: 12px;
+  background: var(--azul-bebe);
+  color: var(--texto);
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 12px;
 }
 
-/* ===== FLORES DECORATIVAS CLICÁVEIS ===== */
-.flor-decorativa {
-position: fixed;
-width: 64px;
-height: 64px;
-z-index: 999;
-cursor: pointer;
-user-select: none;
-pointer-events: auto;
-filter: drop-shadow(0 3px 6px rgba(0,0,0,.15));
-transition: transform .15s;
-}
-.flor-decorativa:hover { transform: scale(1.12) rotate(6deg); }
-
-/* Animação ao clicar */
-.flor-decorativa.girando {
-animation: girarFlor 1s ease-in-out;
-}
-@keyframes girarFlor {
-0% { transform: scale(1) rotate(0deg); }
-40% { transform: scale(1.6) rotate(180deg); }
-100% { transform: scale(1) rotate(360deg); }
-}
-
-/* Explosão de pétalas */
-.petala {
-position: fixed;
-width: 10px; height: 10px;
-border-radius: 50% 0 50% 50%;
-pointer-events: none;
-z-index: 1000;
-animation: cairPetala 1.2s ease-out forwards;
-}
-@keyframes cairPetala {
-0% { transform: translate(0,0) rotate(0); opacity: 1; }
-100% { transform: translate(var(--dx), var(--dy)) rotate(360deg); opacity: 0; }
-}
-
-/* Rodapé florido */
+/* Rodapé */
 footer {
-background: linear-gradient(135deg, var(--amarelo-claro), var(--branco));
-border-top: 4px solid var(--amarelo-vivo);
-text-align: center;
-padding: 20px;
-color: var(--marrom);
+  background: linear-gradient(135deg, var(--azul-claro), var(--branco));
+  border-top: 4px solid var(--azul-bebe);
+  text-align: center;
+  padding: 20px;
+  color: var(--texto);
 }
-footer::before { content: "🌻 🤍 🌻"; display: block; font-size: 20px; margin-bottom: 8px; }
