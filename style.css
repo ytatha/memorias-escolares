@@ -1,126 +1,147 @@
-/* ===== TEMA GIRASSOL ===== */
+/* ===== TEMA GIRASSOL VIVIDO ===== */
 :root {
---amarelo: #FFD500;
---amarelo-claro: #FFF3B0;
---amarelo-escuro: #E6B800;
---marrom: #5C4033;
+--amarelo: #FFD400;
+--amarelo-vivo: #FFC300;
+--amarelo-claro: #FFF7C2;
+--laranja: #FF9F1C;
+--marrom: #5C3D1E;
+--verde: #7CB518;
 --branco: #FFFFFF;
---creme: #FFFDF5;
---texto: #3A2E1F;
+--creme: #FFFDF0;
+--texto: #3A2A12;
 }
 
-/* Fundo geral com tom creme e flores brancas discretas */
+/* Fundo creme com pontinhos brancos (flores simples) */
 body {
 background-color: var(--creme);
 background-image:
-radial-gradient(circle at 10% 20%, rgba(255,255,255,0.9) 6px, transparent 7px),
-radial-gradient(circle at 80% 40%, rgba(255,255,255,0.8) 8px, transparent 9px),
-radial-gradient(circle at 30% 80%, rgba(255,255,255,0.85) 5px, transparent 6px),
-radial-gradient(circle at 65% 15%, rgba(255,255,255,0.7) 7px, transparent 8px);
-background-size: 300px 300px, 400px 400px, 350px 350px, 450px 450px;
+radial-gradient(circle at 12% 18%, #fff 6px, transparent 7px),
+radial-gradient(circle at 82% 35%, #fff 5px, transparent 6px),
+radial-gradient(circle at 28% 78%, #fff 7px, transparent 8px),
+radial-gradient(circle at 68% 12%, #fff 4px, transparent 5px),
+radial-gradient(circle at 50% 55%, #fff 5px, transparent 6px);
+background-size: 320px 320px, 420px 420px, 360px 360px, 480px 480px, 280px 280px;
 color: var(--texto);
 font-family: "Georgia", "Segoe UI", sans-serif;
 line-height: 1.6;
+overflow-x: hidden;
 }
 
-/* Cabeçalho com degradê amarelo */
+/* Cabeçalho com degradê bem vivo */
 header, .hero, h1 {
-background: linear-gradient(135deg, var(--amarelo) 0%, var(--amarelo-escuro) 100%);
+background: linear-gradient(135deg, var(--amarelo) 0%, var(--laranja) 60%, var(--amarelo-vivo) 100%);
 color: var(--marrom);
-}
-
-h1 {
 text-shadow: 1px 1px 0 var(--branco);
-padding: 20px;
-border-radius: 12px;
+padding: 24px;
+border-radius: 0 0 24px 24px;
 }
 
+h1 { font-size: 2.2rem; }
+
+/* Títulos de seção com girassol e cor viva */
 h2 {
 color: var(--marrom);
-border-left: 6px solid var(--amarelo);
-padding-left: 12px;
-background: var(--amarelo-claro);
-border-radius: 0 8px 8px 0;
+background: linear-gradient(90deg, var(--amarelo-claro), var(--branco));
+border-left: 8px solid var(--amarelo-vivo);
+padding: 10px 14px;
+border-radius: 0 14px 14px 0;
 }
+h2::before { content: "🌻 "; }
 
-h3 {
-color: var(--amarelo-escuro);
-}
+h3 { color: var(--laranja); }
 
-/* Girassol decorativo antes dos títulos de seção */
-h2::before {
-content: "🌻 ";
-}
-
-/* Cards / seções com borda amarela e detalhe de flor branca */
+/* Cards com borda amarela e flor branca no canto */
 section, .card, article {
-background-color: var(--branco);
+background: var(--branco);
 border: 2px solid var(--amarelo-claro);
-border-radius: 16px;
+border-radius: 18px;
 padding: 20px;
 margin: 20px 0;
-box-shadow: 0 4px 12px rgba(230,184,0,0.15);
+box-shadow: 0 6px 16px rgba(255,159,28,0.18);
 position: relative;
+transition: transform .25s, box-shadow .25s;
 }
-
-/* Detalhe de flor branca no canto do card */
-section::after, .card::after {
+section:hover, .card:hover, article:hover {
+transform: translateY(-4px);
+box-shadow: 0 10px 22px rgba(255,159,28,0.3);
+}
+section::after, .card::after, article::after {
 content: "🤍";
 position: absolute;
-top: 8px;
-right: 12px;
+top: 8px; right: 12px;
 font-size: 18px;
-opacity: 0.7;
+opacity: .8;
 }
 
-/* Links */
-a {
-color: var(--amarelo-escuro);
-text-decoration: none;
-border-bottom: 2px dotted var(--amarelo);
-}
-a:hover {
-color: var(--marrom);
-background: var(--amarelo-claro);
-}
+/* Links e botões vivos */
+a { color: var(--laranja); text-decoration: none; border-bottom: 2px dotted var(--amarelo-vivo); }
+a:hover { color: var(--marrom); background: var(--amarelo-claro); }
 
-/* Botões */
 button, .btn {
-background: var(--amarelo);
+background: linear-gradient(135deg, var(--amarelo), var(--laranja));
 color: var(--marrom);
-border: 2px solid var(--amarelo-escuro);
-border-radius: 24px;
-padding: 10px 22px;
+border: none;
+border-radius: 26px;
+padding: 10px 24px;
 font-weight: bold;
 cursor: pointer;
-transition: 0.3s;
+transition: transform .2s, filter .2s;
 }
-button:hover, .btn:hover {
-background: var(--amarelo-escuro);
-color: var(--branco);
-transform: scale(1.05);
-}
+button:hover, .btn:hover { transform: scale(1.06); filter: brightness(1.08); }
 
-/* Notas das redações (ex: 720.0) em destaque amarelo */
+/* Notas das redações em destaque */
 .nota, .score {
-background: var(--amarelo);
+background: var(--amarelo-vivo);
 color: var(--marrom);
 font-weight: bold;
 padding: 2px 10px;
 border-radius: 12px;
 }
 
-/* Rodapé */
+/* ===== FLORES DECORATIVAS CLICÁVEIS ===== */
+.flor-decorativa {
+position: fixed;
+width: 64px;
+height: 64px;
+z-index: 999;
+cursor: pointer;
+user-select: none;
+pointer-events: auto;
+filter: drop-shadow(0 3px 6px rgba(0,0,0,.15));
+transition: transform .15s;
+}
+.flor-decorativa:hover { transform: scale(1.12) rotate(6deg); }
+
+/* Animação ao clicar */
+.flor-decorativa.girando {
+animation: girarFlor 1s ease-in-out;
+}
+@keyframes girarFlor {
+0% { transform: scale(1) rotate(0deg); }
+40% { transform: scale(1.6) rotate(180deg); }
+100% { transform: scale(1) rotate(360deg); }
+}
+
+/* Explosão de pétalas */
+.petala {
+position: fixed;
+width: 10px; height: 10px;
+border-radius: 50% 0 50% 50%;
+pointer-events: none;
+z-index: 1000;
+animation: cairPetala 1.2s ease-out forwards;
+}
+@keyframes cairPetala {
+0% { transform: translate(0,0) rotate(0); opacity: 1; }
+100% { transform: translate(var(--dx), var(--dy)) rotate(360deg); opacity: 0; }
+}
+
+/* Rodapé florido */
 footer {
 background: linear-gradient(135deg, var(--amarelo-claro), var(--branco));
-border-top: 4px solid var(--amarelo);
+border-top: 4px solid var(--amarelo-vivo);
 text-align: center;
 padding: 20px;
 color: var(--marrom);
 }
-footer::before {
-content: "🌻 🤍 🌻";
-display: block;
-font-size: 20px;
-margin-bottom: 8px;
-}
+footer::before { content: "🌻 🤍 🌻"; display: block; font-size: 20px; margin-bottom: 8px; }
