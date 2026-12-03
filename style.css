@@ -1,1 +1,174 @@
+/* ===== TEMA AZUL BEBÊ ===== */
+:root {
+  --azul-bebe: #AEE2FF;
+  --azul-claro: #E3F4FF;
+  --azul-medio: #7FC8F8;
+  --azul-escuro: #4A90C2;
+  --branco: #FFFFFF;
+  --texto: #2C3E50;
+  --sombra: rgba(127, 200, 248, 0.25);
+}
 
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--azul-claro);
+  color: var(--texto);
+  font-family: "Georgia", "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== CABEÇALHO ===== */
+header,
+.hero {
+  background: linear-gradient(135deg, var(--azul-bebe) 0%, var(--azul-medio) 100%);
+  color: var(--texto);
+  text-shadow: 1px 1px 0 var(--branco);
+  padding: 32px 20px;
+  border-radius: 0 0 24px 24px;
+  text-align: center;
+  box-shadow: 0 6px 16px var(--sombra);
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin: 0 0 12px;
+  background: none;
+  padding: 0;
+}
+
+header p,
+.hero p {
+  margin: 6px 0;
+  font-size: 1.05rem;
+}
+
+/* ===== TÍTULOS ===== */
+h2 {
+  color: var(--azul-escuro);
+  background: linear-gradient(90deg, var(--azul-claro), var(--branco));
+  border-left: 8px solid var(--azul-bebe);
+  padding: 10px 14px;
+  border-radius: 0 14px 14px 0;
+  margin-top: 32px;
+}
+
+h3 {
+  color: var(--azul-medio);
+  margin-top: 20px;
+}
+
+/* ===== CONTAINER ===== */
+main,
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===== CARDS / SEÇÕES ===== */
+section,
+.card,
+article {
+  background: var(--branco);
+  border: 2px solid var(--azul-bebe);
+  border-radius: 18px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 6px 16px var(--sombra);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+section:hover,
+.card:hover,
+article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(127, 200, 248, 0.4);
+}
+
+/* ===== LINKS ===== */
+a {
+  color: var(--azul-escuro);
+  text-decoration: none;
+  border-bottom: 2px dotted var(--azul-medio);
+  transition: color 0.2s, background 0.2s;
+}
+
+a:hover {
+  color: var(--texto);
+  background: var(--azul-claro);
+}
+
+/* ===== BOTÕES ===== */
+button,
+.btn {
+  background: linear-gradient(135deg, var(--azul-bebe), var(--azul-medio));
+  color: var(--texto);
+  border: none;
+  border-radius: 26px;
+  padding: 10px 24px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+button:hover,
+.btn:hover {
+  transform: scale(1.06);
+  filter: brightness(1.05);
+}
+
+button:active,
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* ===== NOTAS DAS REDAÇÕES ===== */
+.nota,
+.score {
+  background: var(--azul-bebe);
+  color: var(--texto);
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-left: 6px;
+}
+
+/* ===== LISTAS ===== */
+ul,
+ol {
+  padding-left: 22px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+  background: linear-gradient(135deg, var(--azul-claro), var(--branco));
+  border-top: 4px solid var(--azul-bebe);
+  text-align: center;
+  padding: 20px;
+  color: var(--texto);
+  margin-top: 40px;
+  border-radius: 24px 24px 0 0;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 600px) {
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.2rem; }
+  main, .container { padding: 12px; }
+  section, .card, article { padding: 14px; }
+}
