@@ -1,77 +1,132 @@
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-// SVGs das flores
-const girassolSVG = `
-<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"&gt;
-<g fill="#FFC300">
-<ellipse cx="50" cy="15" rx="10" ry="18"/>
-<ellipse cx="50" cy="85" rx="10" ry="18"/>
-<ellipse cx="15" cy="50" rx="18" ry="10"/>
-<ellipse cx="85" cy="50" rx="18" ry="10"/>
-<ellipse cx="25" cy="25" rx="12" ry="16" transform="rotate(45 25 25)"/>
-<ellipse cx="75" cy="25" rx="12" ry="16" transform="rotate(-45 75 25)"/>
-<ellipse cx="25" cy="75" rx="12" ry="16" transform="rotate(-45 25 75)"/>
-<ellipse cx="75" cy="75" rx="12" ry="16" transform="rotate(45 75 75)"/>
-</g>
-<circle cx="50" cy="50" r="18" fill="#5C3D1E"/>
-</svg>`;
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha História Escolar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-const florBrancaSVG = `
-<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"&gt;
-<g fill="#FFFFFF" stroke="#E6B800" stroke-width="2">
-<circle cx="50" cy="22" r="14"/>
-<circle cx="50" cy="78" r="14"/>
-<circle cx="22" cy="50" r="14"/>
-<circle cx="78" cy="50" r="14"/>
-<circle cx="30" cy="30" r="12"/>
-<circle cx="70" cy="30" r="12"/>
-<circle cx="30" cy="70" r="12"/>
-<circle cx="70" cy="70" r="12"/>
-</g>
-<circle cx="50" cy="50" r="12" fill="#FFD400"/>
-</svg>`;
+  <header>
+    <h1>Minha História Escolar</h1>
+    <p>Do Jardim de Infância ao 3º ano do Ensino Médio — memórias que construíram quem somos.</p>
+    <p>✨ Formandos 2026 ✨</p>
+  </header>
 
-// Posições fixas nas laterais (evita cobrir o texto)
-const posicoes = [
-{ top: "12%", left: "2%" },
-{ top: "35%", right: "2%" },
-{ top: "62%", left: "3%" },
-{ top: "82%", right: "3%" },
-{ top: "48%", left: "1%" },
-{ top: "22%", right: "1%" }
-];
+  <main class="container">
 
-posicoes.forEach((pos, i) => {
-const flor = document.createElement("div");
-flor.className = "flor-decorativa";
-flor.style.top = pos.top;
-if (pos.left) flor.style.left = pos.left;
-if (pos.right) flor.style.right = pos.right;
-flor.innerHTML = i % 2 === 0 ? girassolSVG : florBrancaSVG;
-document.body.appendChild(flor);
+    <section>
+      <h2>Jardim de Infância / Pré-escola</h2>
+      <p>Onde tudo começou: descobertas, amizades e muita imaginação.</p>
 
-flor.addEventListener("click", function () {
-// gira
-flor.classList.add("girando");
-setTimeout(() => flor.classList.remove("girando"), 1000);
+      <article>
+        <h3>Meu primeiro dia</h3>
+        <p>Chorei quando minha mãe foi embora, mas a tia me deu um abraço e eu n parava de chorar e vomitei ela. Em minutos, eu já estava desenhando e brincando com masinha.</p>
+      </article>
 
-// explosão de pétalas
-const cores = ["#FFD400", "#FFC300", "#FF9F1C", "#FFFFFF", "#7CB518"];
-const rect = flor.getBoundingClientRect();
-for (let j = 0; j < 12; j++) {
-const p = document.createElement("div");
-p.className = "petala";
-p.style.left = rect.left + rect.width / 2 + "px";
-p.style.top = rect.top + rect.height / 2 + "px";
-p.style.background = cores[Math.floor(Math.random() * cores.length)];
-const ang = Math.random() * Math.PI * 2;
-const dist = 60 + Math.random() * 80;
-p.style.setProperty("--dx", Math.cos(ang) * dist + "px");
-p.style.setProperty("--dy", Math.sin(ang) * dist + "px");
-document.body.appendChild(p);
-setTimeout(() => p.remove(), 1200);
-}
-});
-});
-});
-</script>
+      <article>
+        <h3>Fim de 3°ano no ensino fundamental</h3>
+        <p>Depois de 3 anos de trajeto escolar, tirei foto natalina, a ultima depois de começar uma nova vida...</p>
+      </article>
+
+      <article>
+        <h3>Primeira amizade</h3>
+        <p>Conheci minha primeira amiga depois de uma "missa" de bonecas na escola. Ela se chamava Hilary e depois de uns dias descobri que a mãe dela era amiga da minha mãe.</p>
+        <p><strong>Curiosidade:</strong> Nessa época, eu colecionava borboletas e desenhava muito. Minha mãe me encontrava cheia de mato terra, depois de tentar pegar mais borboletas!</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Ensino Fundamental I (1º ao 5º ano)</h2>
+      <p>Alfabetização, primeiros desafios e muitas descobertas.</p>
+
+      <article>
+        <h3>Primeiros conhecimentos</h3>
+        <p>No 1°ano do ensino fundamental aprendi a escrever e ler aos poucos!</p>
+      </article>
+
+      <article>
+        <h3>4 ano do ensino fundamental</h3>
+        <p>ultimo ano antes de viajar, ano de despedidas, recordações e muita dificuldades.</p>
+      </article>
+
+      <article>
+        <h3>Adaptação em uma escola nova</h3>
+        <p>Estudei em Boa Vista o 5° ano do fundamental, fiz novas amizades que me ajudaram a melhorar meu português.</p>
+        <p><strong>Momento inesquecível:</strong> O momento que consegui me virar a dialogar com as pessoas em português.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Ensino Fundamental II (6º ao 9º ano)</h2>
+      <p>Mudanças, descobertas, trabalho em equipe e desafios superados.</p>
+
+      <article>
+        <h3>Feira medieval</h3>
+        <p>No 5° ano eu fiz uma maquete de vulcão a qual foi o melhor de todos.</p>
+      </article>
+
+      <article>
+        <h3>Mudança de escola</h3>
+        <p>No 6° ano ocorreu a pandemia de covid-19, a qual fiquei trancada em casa quase 2 anos...sem estudar e sem video-aula.</p>
+      </article>
+
+      <article>
+        <h3>volta as aulas</h3>
+        <p>No 7 ano eu voltei para as aulas e fiz novos amigos em cuiaba.</p>
+        <p><strong>Causo marcante:</strong> No 9º ano, fui aluna destaque com as melhoras notas do colégio.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Ensino Médio (1º ao 3º ano)</h2>
+      <p>Maturidade, escolhas, amigos para a vida e a reta final.</p>
+
+      <article>
+        <h3>Novos horizontes</h3>
+        <p>Chegar ao 1º ano foi assustador: novos professores, mais responsabilidade. Mas fiz amigos que estão comigo até hoje e descobri paixões (arte e biologia). Fiz amizades depois de brigas e no final agora somos melhores amigas...</p>
+      </article>
+
+      <article>
+        <h3>Concentração e estudos</h3>
+        <p>No 2º ano, me esforçei muito para ter boas notas e ser aluna exemplar.</p>
+      </article>
+
+      <article>
+        <h3>O fim de uma jornada</h3>
+        <p>O 3º ano foi intenso: estudos, pressão, despedidas. Realizei varios vestibulares com fé de passar em biomedicina ou farmacia.</p>
+        <p><strong>Superação:</strong> No 3º ano, aprendi a gerenciar o tempo e a importância de pedir ajuda quando necessário e pensar no futuro que depende de mim.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Portfólio de Redações</h2>
+      <p>Produções literárias e textuais desenvolvidas nas aulas de Língua Portuguesa e Redação. Clique em um tema para ler o texto completo.</p>
+
+      <ul>
+        <li>O RESPEITO ÀS DIFERENÇAS COMO CAMINHO PARA A SUPERAÇÃO DOS CONFLITOS SOCIAIS NA SOCIEDADE CONTEMPORÂNEA <span class="nota">720.0</span></li>
+        <li>Quando a seca encontra a enchente: impactos sociais e econômicos das mudanças no ciclo hidrológico <span class="nota">760.0</span></li>
+        <li>A estética como imperativo: riscos e implicações do uso indiscriminado de canetas emagrecedoras <span class="nota">800.0</span></li>
+        <li>O uso da Inteligência Artificial e as deepfakes: o que é real e o que é fictício na vida online? <span class="nota">760.0</span></li>
+        <li>AGRO FORTE, FUTURO SUSTENTÁVEL: EQUILÍBRIO ENTRE PRODUÇÃO E MEIO AMBIENTE <span class="nota">800.0</span></li>
+        <li>Inclusão digital no Brasil: caminhos e desafios na sociedade contemporânea. <span class="nota">760.0</span></li>
+        <li>Da diversão ao endividamento: efeitos socioeconômicos das bets na vida de jovens brasileiros <span class="nota">920.0</span></li>
+        <li>Cultura fitness: bem-estar ou busca por estética inatingível <span class="nota">960.0</span></li>
+        <li>Consumo, mídia e cultura: como referências mediadas por algoritmos influenciam os modos de vida na sociedade contemporânea <span class="nota">760</span></li>
+        <li>Os desafios para a preservação dos monumentos históricos no Brasil contemporâneo <span class="nota">840.0</span></li>
+        <li>Obsolescência tecnológica e descarte de resíduos eletrônicos: desafios para a sustentabilidade no Brasil <span class="nota">880.0</span></li>
+      </ul>
+
+      <p><strong>Total de 15 redações:</strong> Cada texto representa uma etapa da minha evolução na escrita. As notas estão ao lado de cada tema.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>✨ Minha História Escolar — Formandos 2026 ✨</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
